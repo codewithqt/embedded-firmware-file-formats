@@ -63,3 +63,7 @@ Keep the diagrams directory beside the Markdown files when downloading the repos
 ## 6. Engineering precautions
 
 Always verify the actual device memory map, flash erase geometry, application base, load ranges and startup behavior before flashing. Example addresses, linker fragments and command output in these tutorials are educational; they are not a substitute for target compilation, hardware testing or vendor documentation.
+
+## Companion guide: USB
+
+[USB — Embedded Software Engineering Guide](usb/README.md) — USB 2.0, USB 3.x, Type-C, Power Delivery, Renesas and STM32.
